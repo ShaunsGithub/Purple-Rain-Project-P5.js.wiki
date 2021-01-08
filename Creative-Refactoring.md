@@ -2,4 +2,4 @@
 
 ## More Realistic
 
-The raindrops disappeared off the bottom of the screen. There was no effect when they hit the ground.
+https://media.giphy.com/media/Jb8XXHhcJsLDbV3h9R/giphy.gif
